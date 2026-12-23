@@ -3,7 +3,8 @@
 #include <queue>
 #include <utility>
 #include <cmath>
-//Same as W2-11, will redo that one using adj list
+//Same as W2-11, redid that using adj list
+
 using namespace std;
 
 int main() {
